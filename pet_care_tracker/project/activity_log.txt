@@ -1,0 +1,15 @@
+Sprint #1 
+4/6 - Created home.php/index, header.php, footer.php, and style.css. Used a light blue base and allowed claude to chose secondary colors that compliment the base. Took the liberty of editing the each page including header, footer, and home.
+Added dashboard using claude prompt, didn't do a lot of adjusting as the initial output had almost all items needed. 
+
+4/7 - Created add_pet.php and edit_pet.php, modified dashboard to redirect edit and add buttons to proper pages as well as footer/header to display. Generated add_appointment.php, edited to code to includes footer/header. revamped the dashboard to redirect add appointments button to proper page. Made the pages I have so far redirect to the correct pages and troubleshooted some syntax errors.
+
+4/8 - Generated edit _appointment.php, added all the proper code so that all navigation links are working as well as footer/heading. Genertaed both add_medication and edit_medications, configured code to properly display CSS and all navigation buttons work properly.
+
+Claude AI Shared links ---> https://claude.ai/share/ea263a7e-a5e7-4f20-b168-e0adb30ee20b
+
+Sprint #2 
+4/13 Added $_SESSION['pets'] = []; to index page. Created pet.php adding necessary items including pet name, age, breed, weight, etc. Added an index.php to the pets folder to try and link pet.php -> add_pets.php and edit_pets.php
+4/14 Focused main effort on add_pets.php and using the SESSION to post onto the index.php. As well as making sure that the index and pet.php link lead to the correct areas. I am trying to get the delete button to work but I am having a hard time troubleshooting it and getting it to post. 
+4/15 index.php controller not flowing data appropriately, it is confusing me but I am trying various trouble shooting methods. Going over all the buttons that lead to the right place. 
+
